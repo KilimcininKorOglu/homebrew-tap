@@ -1,11 +1,11 @@
 cask "openrunner" do
-  version "1.4.0"
-  sha256 "e557f420c7a4003ec1cb8b91111702ae4fad077ac1900d72cd95df80a42ebbf8"
+  version "1.5.0"
+  sha256 "f3195046850f9e107aa32aec150901a0b345387aeb286ce791e369529d64e2cc"
 
-  url "https://github.com/KilimcininKorOglu/OpenRunner/releases/download/v#{version}/openrunner-darwin-arm64.tar.gz"
+  url "https://github.com/Open-Runner/OpenRunner/releases/download/v#{version}/openrunner-darwin-arm64.tar.gz"
   name "OpenRunner"
   desc "Self-hosted runner for GitHub Actions"
-  homepage "https://github.com/KilimcininKorOglu/OpenRunner"
+  homepage "https://github.com/Open-Runner/OpenRunner"
 
   livecheck do
     url :url
