@@ -1,6 +1,6 @@
 cask "revzen" do
-  version "1.3.5"
-  sha256 "13b5df73e4225749203c3bd4e23cae72f0abcb642a8209d8b1e704d000bd8662"
+  version "1.3.6"
+  sha256 "456f8f934c4c91655ff2881396966a391acfcac66d8aec85a49836a05248881a"
 
   url "https://github.com/KilimcininKorOglu/Revzen/releases/download/v#{version}/Revzen.dmg",
       verified: "github.com/KilimcininKorOglu/Revzen/"
