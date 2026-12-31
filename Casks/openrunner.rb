@@ -1,6 +1,6 @@
 cask "openrunner" do
-  version "1.9.0"
-  sha256 "8c5b8170234666540c011307ea443f0ed82eb7a7a7312271450140cea4f71ee3"
+  version "1.9.1"
+  sha256 "1d015be1cee972c1aab9605ea9c2db62f84053f16f689b9a4c152506bd632528"
 
   url "https://github.com/Open-Runner/OpenRunner/releases/download/v#{version}/openrunner-darwin-arm64.tar.gz"
   name "OpenRunner"
